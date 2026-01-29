@@ -1,0 +1,161 @@
+@charset "utf-8";
+body {
+    background-color: hsla(347,82%,74%,1.00);
+    width: 100%;
+    height: 100vh;
+}
+.imbaner {
+    width: 100%;
+    background-size: contain;
+    height: 100vh;
+    border: 6pt solid hsla(0,0%,100%,1.00);
+    border-radius: 23px;
+    background-image: url(img/img%20png%20vanilla/ban.png);
+    background-repeat: no-repeat;
+    background-position: 50% 0%;
+}
+h1 {
+    color: hsla(0,0%,100%,1.00);
+    font-style: normal;
+    font-weight: bold;
+    font-size: 50pt;
+    text-align: center;
+    background-color: hsla(26,91%,69%,1.00);
+    width: 338pt;
+    padding-top: 32px;
+    padding-right: 32px;
+    padding-bottom: 32px;
+    padding-left: 32px;
+    text-shadow: 6px 4px hsla(0,0%,0%,1.00);
+    border: 9pt solid hsla(0,0%,100%,1.00);
+    border-radius: 42px;
+    margin-left: 30%;
+    font-family: Cherry Bomb One;
+}
+h2 {
+    font-family: "Cherry Bomb One";
+    text-align: center;
+    font-size: 40pt;
+    color: hsla(0,0%,100%,1.00);
+    text-shadow: 12px 5px hsla(0,0%,0%,1.00);
+}
+h3 {
+    background-color: hsla(26,91%,69%,1.00);
+    float: left;
+    width: 50px;
+    text-align: center;
+    border: 5pt solid hsla(0,0%,100%,1.00);
+    margin-left: 58px;
+    font-family: "Cherry Bomb One";
+    border-radius: 8px;
+    padding-top: 3px;
+    padding-right: 3px;
+    padding-bottom: 3px;
+    padding-left: 3px;
+    margin-right: 32px;
+
+}
+
+
+p {
+    width: 60%;
+    font-weight: normal;
+    font-size: 23pt;
+    text-align: center;
+    margin-left: 23%;
+    font-family: "Mr De Haviland";
+}
+.imch {
+    border-radius: 38px;
+    margin-left: 30px;
+    float: left;
+    border: 7pt solid hsla(43,94%,94%,1.00);
+    width: 90%;
+    padding-left: 24px;
+    margin-bottom: 19px;
+    padding-bottom: 70px;
+
+}
+#btn-menu {
+    display: none;
+}
+#btn-menu:checked~.menu {
+    margin-left: 8px;
+}
+
+.menu {
+}
+.menu ul {
+    list-style-type: none;
+}
+
+
+
+header {
+    width: 100%;
+    height: 90px;
+    position: fixed;
+}
+.logo {
+    background-image: url(img/img%20png%20vanilla/vanilla%20png.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 150px;
+    height: 60px;
+    position: fixed;
+    right: 20px;
+    top: 25px;
+}
+.menu {
+    background-image: url(img/img%20png%20vanilla/hamburger.png);
+    margin-left: -600px;
+}
+.menu li {
+    margin-left: 43px;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    background-color: hsla(43,94%,94%,1.00);
+    border: 4px solid hsla(14,85%,84%,1.00);
+    border-radius: 16px;
+    font-family: "Cherry Bomb One";
+}
+.menu a  {
+    color: hsla(0,0%,0%,1.00);
+    text-decoration: none;
+}
+.menu a:hover  {
+    color: hsla(0,0%,100%,1.00);
+    text-decoration: none;
+}
+
+.menu li:hover  {
+    margin-left: 43px;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    background-color: hsla(359,84%,83%,0.61);
+    border: 4px solid hsla(348,79%,72%,1.00);
+    border-radius: 16px;
+    color: hsla(0,0%,100%,1.00);
+}
+.menu ul  {
+    width: 197px;
+    display: flex;
+    flex-direction: column;
+}
+label {
+    cursor: pointer;
+}
+
+@media (min-width: 551px) and (max-width: 1100px){
+.menu ul {
+    flex-direction: row;
+}
+
+}
+
+@media (min-width: 975px) and (max-width: 1100px){
+}

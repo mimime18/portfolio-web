@@ -1,0 +1,56 @@
+@charset "utf-8";
+.noeimg {
+    width: 100%;
+    height: 190px;
+    background-image: url(../ilustraciones%20para%20web%20portfolio/a.png);
+    background-size: cover;
+    background-position: 29% 17%;
+    border-radius: 31px;
+    border: 4pt solid hsla(0,100%,88%,1.00);
+    margin-bottom: 36px;
+    color: hsla(0,0%,100%,1.00);
+    text-decoration: none;
+    text-align: center;
+    font-size: 30pt;
+    padding-top: 50px;
+    font-variant: normal;
+    text-shadow: 10px 3px hsla(0,0%,0%,1.00);
+}
+.noeimg2 {
+    width: 100%;
+    height: 190px;
+    background-image: url(../ilustraciones%20para%20web%20portfolio/2.png);
+    background-size: cover;
+    background-position: 29% 17%;
+    border-radius: 31px;
+    border: 4pt solid hsla(0,100%,88%,1.00);
+    margin-bottom: 36px;
+    color: hsla(0,0%,100%,1.00);
+    text-decoration: none;
+    text-align: center;
+    font-size: 30pt;
+    padding-top: 50px;
+    font-variant: normal;
+    text-shadow: 10px 3px hsla(0,0%,0%,1.00);
+}
+.noeimg3 {
+    width: 100%;
+    height: 190px;
+    background-image: url(../ilustraciones%20para%20web%20portfolio/3.png);
+    background-size: cover;
+    border-radius: 31px;
+    border: 4pt solid hsla(0,100%,88%,1.00);
+    margin-bottom: 36px;
+    color: hsla(0,0%,100%,1.00);
+    text-decoration: none;
+    text-align: center;
+    font-size: 30pt;
+    padding-top: 50px;
+    font-variant: normal;
+    text-shadow: 10px 3px hsla(0,0%,0%,1.00);
+    background-position: 0% 26%;
+}
+.noeimg a {
+    color: hsla(0,0%,100%,1.00);
+    text-decoration: none;
+}

@@ -1,0 +1,99 @@
+@charset "utf-8";
+h2 {
+    font-size: 22pt;
+    text-shadow: 4px 0px hsla(0,0%,0%,1.00);
+    margin-left: 36px;
+
+}
+footer {
+    width: 100%;
+    height: 250px;
+    background-color: hsla(29,100%,67%,1.00);
+}
+.col-1 {
+    width: 30%;
+    padding-top: 10px;
+    padding-left: 40px;
+    font-family: "Mr De Haviland";
+    font-size: 18pt;
+    text-align: center;
+    list-style-type: none;
+    float: left;
+}
+.col-3 {
+    width: 30%;
+    padding-top: 10px;
+    padding-left: 40px;
+    font-family: "Mr De Haviland";
+    font-size: 18pt;
+    text-align: center;
+    list-style-type: none;
+    float: left;
+}
+.col-2 {
+    width: 30%;
+    padding-top: 10px;
+    padding-left: 40px;
+    font-family: "Mr De Haviland";
+    font-size: 18pt;
+    text-align: center;
+    list-style-type: none;
+    float: left;
+}
+.col-2 ul {
+    width: 30%;
+    padding-top: 10px;
+    padding-left: 40px;
+    font-family: "Mr De Haviland";
+    font-size: 18pt;
+    text-align: center;
+    list-style-type: none;
+    float: left;
+    background-image: url(../apgi%201%20dw/heladeria/Img/rrss.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 110px;
+    margin-left: 155px;
+    margin-top: -8px;
+}
+.col-3 iframe  {
+    width: 150px;
+    padding-top: 10px;
+    padding-left: 40px;
+    font-family: "Mr De Haviland";
+    font-size: 18pt;
+    text-align: center;
+    list-style-type: none;
+    float: left;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 150px;
+    margin-top: -26px;
+    margin-left: 100px;
+}
+.col-1 ul li {
+    list-style-type: none;
+}
+form {
+    border-radius: 6px;
+    float: left;
+    padding-left: 18px;
+    background-color: hsla(0,100%,85%,1.00);
+    margin-left: 85px;
+    padding-top: 18px;
+    padding-right: 18px;
+    padding-bottom: 18px;
+    margin-top: 38px;
+}
+.imgform {
+    width: 100%;
+    height: 230px;
+    background-color: hsla(43,94%,94%,1.00);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(img/img%20png%20vanilla/tiger.png);
+    background-position: 50% 0%;
+}
+
+@media (min-width:551px) and (max-width:1100px){
+}

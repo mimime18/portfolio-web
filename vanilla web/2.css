@@ -1,0 +1,49 @@
+@charset "utf-8";
+.com1 {
+    background-image: url(img/comic/portada.png);
+    width: 50%;
+    height: 700px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 7pt solid hsla(29,100%,67%,1.00);
+    border-radius: 47px;
+    background-position: 0% 23%;
+    margin-top: 27px;
+    margin-left: 383px;
+}
+.com2 {
+    background-image: url(img/comic/1.png);
+    width: 562px;
+    height: 800px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border: 7pt solid hsla(29,100%,67%,1.00);
+    border-radius: 47px;
+    margin-top: 27px;
+    margin-left: 500px;
+    background-position: 56% 0%;
+}
+.com3 {
+    background-image: url(img/comic/2.png);
+    width: 562px;
+    height: 800px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border: 7pt solid hsla(29,100%,67%,1.00);
+    border-radius: 47px;
+    margin-top: 27px;
+    margin-left: 500px;
+    background-position: 56% 0%;
+}
+.com4 {
+    background-image: url(img/comic/3.png);
+    width: 562px;
+    height: 800px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border: 7pt solid hsla(29,100%,67%,1.00);
+    border-radius: 47px;
+    margin-top: 27px;
+    margin-left: 500px;
+    background-position: 56% 0%;
+}
